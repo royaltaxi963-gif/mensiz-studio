@@ -1,0 +1,11 @@
+[
+ {"id":"hook","text":"Muzlatgich yo‘q. Konditsioner yo‘q. Tashqarida qirq besh daraja issiq. Lekin bobolarimiz cho‘lning o‘rtasida muzdek suv ichishgan. Qanday qilib?"},
+ {"id":"road","text":"Siz o‘n birinchi asrda, Buxoro–Samarqand karvon yo‘lidasiz. Karvonga suv kerak."},
+ {"id":"dig","text":"Avval yerni o‘n ikki metr chuqur qazing. Chuqurlikda yer doim salqin."},
+ {"id":"wall","text":"Lekin suv yerga singib ketadi. Devorni pishiq g‘ishtdan tering va suv o‘tkazmaydigan qorishma bilan suvang."},
+ {"id":"canal","text":"Endi Zarafshondan yer osti kanalini torting. Hovuz suvga to‘ladi."},
+ {"id":"dome","text":"Lekin quyosh suvni isitib, bug‘latib yuboradi. Ustini ulkan g‘isht gumbaz bilan yoping. Gumbaz soya beradi va issiq havoni tepaga chiqarib yuboradi."},
+ {"id":"stairs","text":"Oxirida suvgacha zinapoya tushiring."},
+ {"id":"final","text":"Tabriklaymiz! Siz cho‘lga muzlatgich qurdingiz. Bu — Malik sardobasi. U ming yilga yaqin Navoiy cho‘lida turibdi."},
+ {"id":"cta","text":"Keyingi qismda nimani quraylik? Izohda yozing."}
+]
